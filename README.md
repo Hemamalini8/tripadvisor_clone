@@ -39,6 +39,6 @@ This project replicates the basic structure and design of the platform, focusing
 ## 🔗 How to View
 
 You can explore my Tripadvisor Clone project by visiting:
-[Click Here](https://hemamalini8.github.io/udemy_Website/)
+[Click Here](https://hemamalini8.github.io/tripadvisor_clone/)
 
 Feel free to explore the content and design! ✨
